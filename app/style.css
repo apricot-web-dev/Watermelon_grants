@@ -27,3 +27,6 @@ article small{display:block;margin-top:12px}#chips{margin:12px 0}#results{scroll
 #list blockquote{padding:0;border:none;margin:8px 0}
 #list .badge{background:none;color:#32674d;padding:0;margin:0 14px 0 0;font-weight:650}
 .kicker{overflow-wrap:anywhere}button:focus-visible{outline:3px solid #bc3644}#list article{line-height:1.6}
+.row #url{flex:1 1 auto}
+#go{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+#go svg{width:18px;height:18px;flex:none;transform:none}

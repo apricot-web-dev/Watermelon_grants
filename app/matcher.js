@@ -31,7 +31,7 @@ export default function Matcher({initial}){
 <form onSubmit={e=>{e.preventDefault();search({url:url.trim()})}}><section>
 <label htmlFor="url">Project website</label>
 <div className="row"><input id="url" value={url} onChange={e=>setUrl(e.target.value)} required maxLength={1800} placeholder="yourproject.org"/>
-<button disabled={busy}>{busy?'Matching…':'Find matches →'}</button></div>
+<button id="go" disabled={busy}>{busy?'Matching…':'Find matches'}<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></button></div>
 <button className="link" type="button" disabled={busy} onClick={()=>{setUrl('techforpalestine.org');search({url:'techforpalestine.org'})}}>Try Tech for Palestine</button>
 <textarea aria-label="Project description" rows={2} maxLength={15000} placeholder="Or paste your project description here" value={description} onChange={e=>setDescription(e.target.value)}/>
 <button className="link" type="button" disabled={busy||!description.trim()} onClick={()=>search({text:description})}>Match this description</button>

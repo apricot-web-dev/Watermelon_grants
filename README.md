@@ -1,5 +1,15 @@
 # Watermelon Grants
 
+## Next.js on Vercel
+
+Use Node 24, run `npm ci` then `npm run dev`. The App Router serves the matcher at / and the Node server handles POST /api/match. Run `npm test` and `npm run build` to validate. Local builds use the included exports unless DATABASE_URL or POSTGRES_URL is set.
+
+On Vercel, use the repository root and Next.js preset. Connect Neon through the server-only DATABASE_URL. The build prepares tagged opportunities from CSV and JSON. After compilation the seed script imports a versioned catalog into watermelon_matches_v1 and verifies its row count. Use the table owner connection. Previous versions remain available for rollbacks. For manual imports use `npm run seed` with DATABASE_URL in the shell. Project submissions are processed in memory. The matcher does not store them.
+
+The daily desktop automation and raw SQLite archive remain local. To refresh hosted results, commit updated research-directory.csv, palestine-review.csv, wider-funding-history.csv, causes.tsv, fellowships.json and related.json as applicable and redeploy.
+
+## Local Python edition
+
 The matcher runs from a fresh clone with Python 3.9+ and the included CSV and HTML snapshots. The large SQLite database, raw downloads, local research caches and device-specific daily automation are excluded. Rebuilding the research data requires the source imports below. Run `python3 wider.py` after importing the history and before regenerating the matcher with `python3 fellowships.py`.
 
 Double-click [Start Matcher.command](Start%20Matcher.command) on Mac or run `python3 match.py --open`. Keep the terminal open while using [the local project matcher](http://127.0.0.1:8765/). Paste a public website or enter a description. The reader uses public HTML, skips JavaScript, and prioritizes the first 1,600 characters. Adjust topics and check source links before applying. The matcher reads research-directory.csv and palestine-review.csv on each search.

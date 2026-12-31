@@ -7,3 +7,8 @@ __pycache__/
 .env.*
 *.pem
 *.key
+
+node_modules/
+.next/
+.vercel/
+lib/catalog.json

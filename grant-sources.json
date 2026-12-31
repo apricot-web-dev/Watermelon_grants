@@ -1,0 +1,156 @@
+[
+  {
+    "name": "SMEX Digital Rights Fund",
+    "url": "https://smex.org/digital-rights-fund/",
+    "kind": "lead",
+    "notes": "Digital rights, including informal groups",
+    "proposed_method": "manual_review",
+    "proposed_cadence": "weekly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "IDAH Fund",
+    "url": "https://idah.ps/what-we-fund/",
+    "kind": "lead",
+    "notes": "Palestine advocacy. Check each call separately.",
+    "proposed_method": "manual_review",
+    "proposed_cadence": "weekly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "Palestine Justice Network",
+    "url": "https://thepjn.org/organizational-grants",
+    "kind": "lead",
+    "notes": "Advocacy and education. Check fiscal sponsor requirement.",
+    "proposed_method": "manual_review",
+    "proposed_cadence": "weekly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "Taawon Ruwat",
+    "url": "https://taawon.org/en/node/33097",
+    "kind": "lead",
+    "notes": "Palestinian cultural production and preservation. Check for newer rounds.",
+    "proposed_method": "manual_review",
+    "proposed_cadence": "weekly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "Arab Fund for Arts and Culture",
+    "url": "https://arabculturefund.org/program/9",
+    "kind": "lead",
+    "notes": "Visual arts and multimedia",
+    "proposed_method": "manual_review",
+    "proposed_cadence": "weekly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "NLnet",
+    "url": "https://nlnet.nl/funding/",
+    "kind": "lead",
+    "notes": "Open source. Check theme and geographic rules.",
+    "proposed_method": "manual_review",
+    "proposed_cadence": "weekly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "Open Technology Fund",
+    "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+    "kind": "lead",
+    "notes": "Internet freedom. Confirm current intake.",
+    "proposed_method": "manual_review",
+    "proposed_cadence": "weekly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "UN Partner Portal",
+    "url": "https://www.unpartnerportal.org/landing/opportunities/",
+    "kind": "lead",
+    "notes": "Filter for civil society calls. Verify instrument is a grant.",
+    "proposed_method": "manual_review",
+    "proposed_cadence": "weekly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "UK Find a Grant",
+    "url": "https://www.find-government-grants.service.gov.uk/",
+    "kind": "lead",
+    "notes": "UK government opportunities",
+    "proposed_method": "email_alert",
+    "proposed_cadence": "weekly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "UKRI",
+    "url": "https://www.ukri.org/opportunity/",
+    "kind": "lead",
+    "notes": "Research and innovation",
+    "proposed_method": "email_alert",
+    "proposed_cadence": "weekly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "Grants.gov",
+    "url": "https://www.grants.gov/xml-extract",
+    "kind": "opportunity",
+    "notes": "Daily US federal export. API supplements details.",
+    "proposed_method": "xml",
+    "proposed_cadence": "daily",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false,
+    "terms": "https://www.grants.gov/api/terms-conditions",
+    "search": "https://api.grants.gov/v1/api/search2",
+    "details": "https://api.grants.gov/v1/api/fetchOpportunity",
+    "http_method_for_api": "POST"
+  },
+  {
+    "name": "EU Funding and Tenders",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/support/apis",
+    "kind": "opportunity",
+    "notes": "Select calls for proposals and exclude procurement.",
+    "proposed_method": "api",
+    "proposed_cadence": "daily",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "IRS 990-PF",
+    "url": "https://www.irs.gov/charities-non-profits/form-990-series-downloads",
+    "kind": "award",
+    "notes": "Filter for private foundations and organization recipients. Separate paid from approved.",
+    "proposed_method": "xml",
+    "proposed_cadence": "monthly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "360Giving",
+    "url": "https://grantnav.threesixtygiving.org/datasets/",
+    "kind": "award",
+    "notes": "Check each publisher license and exclude restricted enrichment.",
+    "proposed_method": "publisher_download",
+    "proposed_cadence": "monthly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  },
+  {
+    "name": "USAspending",
+    "url": "https://api.usaspending.gov/docs/endpoints",
+    "kind": "award",
+    "notes": "Filter for grant awards and deduplicate award transactions.",
+    "proposed_method": "api",
+    "proposed_cadence": "monthly",
+    "commercial_reuse_review": "pending",
+    "automation_enabled": false
+  }
+]

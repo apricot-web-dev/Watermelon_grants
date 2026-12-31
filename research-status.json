@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "total": 1301,
+  "source_checks": 53,
+  "missing": 810,
+  "recovered": 37,
+  "searched": 810,
+  "candidates": 65,
+  "remaining": 1245,
+  "due": 0,
+  "batch": 25,
+  "actions": {
+    "Open": 2,
+    "Inquire": 5,
+    "Monitor": 11,
+    "Research": 25,
+    "Channel": 3,
+    "Skip": 7,
+    "Unresolved": 3,
+    "Unreviewed": 1245
+  }
+}

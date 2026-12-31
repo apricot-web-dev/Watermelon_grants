@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://ab-trust.files.svdcdn.com/production/data/ABCT-360-Giving-Data.xlsx?dm=1747236137",
+    "publisher": "360G-ABCT",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "url": "https://cdn.baringfoundation.org.uk/wp-content/uploads/Baring-Fdn-360-Giving-Data-for-2015-2026.xlsx",
+    "publisher": "360G-BaringFdn",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "url": "https://barrowcadbury.org.uk/wp-content/uploads/2025/01/Jul-Oct-2024-360-Giving-Revised.xlsx",
+    "publisher": "360G-barrowcadbury",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "url": "https://www.thebromleytrust.org.uk/wp-content/uploads/2026/03/Bromley-Trust-Grants-Data-1st-May-2017-to-31st-March-2026.xlsx",
+    "publisher": "360G-BromleyTrust",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "url": "https://forrefugees.org/wp-content/uploads/2026/10/360-Giving-Update-Master-File-forRefugees_360Giving_uploadfile_fullgrants_v10.csv",
+    "publisher": "360G-forRefugees",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "url": "https://www.360giving.org/wp-content/uploads/Joffe_Trust_360Giving_grants-2024.xlsx",
+    "publisher": "360G-JoffeTrust",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "url": "https://www.360giving.org/wp-content/uploads/LankellyChase-360Giving-Data-final-2014-2024.xlsx",
+    "publisher": "360G-LankellyChase",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "url": "https://www.phf.org.uk/assets/documents/PHF-360Giving-data-UK-grants-to-organisations-2006-January-2026.xlsx?v=1771431665",
+    "publisher": "360G-phf",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "url": "https://cms.wellcome.org/sites/default/files/2026-09/Wellcome-grants-awarded-1-October-2000-to-9-September-2026.xlsx",
+    "publisher": "360G-wellcome",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "url": "https://sfctappstorage.blob.core.windows.net/360giving/360G-woodward.xlsx",
+    "publisher": "360G-Woodward",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

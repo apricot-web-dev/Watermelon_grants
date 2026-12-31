@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-31",
+  "awards": 17013499,
+  "filers": 193102,
+  "private": 102537,
+  "archives": 75,
+  "opportunities": 82906,
+  "dated": 549,
+  "mentions": 5131,
+  "prospects": 1353,
+  "links": 58,
+  "award_status": {
+    "other": 16971987,
+    "place-review": 405,
+    "context": 412,
+    "direct": 4718,
+    "multi": 2325073,
+    "adjacent": 35975
+  },
+  "notice_status": {
+    "other": 81660,
+    "direct": 106,
+    "restriction-review": 11,
+    "multi": 56454,
+    "adjacent": 1104,
+    "context": 24,
+    "place-review": 1
+  },
+  "current_adjacent": 5,
+  "current_palestine": 0,
+  "direct_filers": 1301,
+  "files": 4949111,
+  "uk": 40017,
+  "uk_mentions": 32,
+  "uk_status": {
+    "other": 36743,
+    "direct": 32,
+    "adjacent": 3242,
+    "multi": 27543
+  },
+  "combined": 17053516,
+  "sector_fallback": 1390696
+}

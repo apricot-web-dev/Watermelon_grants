@@ -1,0 +1,229 @@
+[
+  {
+    "name": "BuildPalestine · ROOT Fellowship",
+    "route": "2027 applications listed as open",
+    "support": "Six months of coaching, workshops and pitching practice",
+    "fit": "Palestinian founders creating impact in the West Bank, Jerusalem or 48 lands. Bring a tested prototype or an operating social enterprise. Registration is optional. Confirm eligibility for work elsewhere, including Gaza.",
+    "next": "Check the application form for the closing date. No cash award confirmed.",
+    "url": "https://buildpalestine.com/what-we-do/the-buildpalestine-fellowship/root/",
+    "stages": [
+      "pilot",
+      "early"
+    ],
+    "priority": 6,
+    "checked": "2026-12-31",
+    "review": "2027-01-04",
+    "region": "Palestine"
+  },
+  {
+    "name": "Echoing Green Fellowship",
+    "route": "Join the Talent Platform",
+    "support": "Founder network and a pathway to fellowship selection",
+    "fit": "One founder or co-founder per venture worldwide. You need to have started serving people. Nonprofits, businesses, hybrids and unincorporated projects can join the selection process.",
+    "next": "Request membership by March 31, 2027 for the first review window. Only members are invited to apply for the fellowship.",
+    "url": "https://echoinggreen.org/fellowship/talent-platform/",
+    "stages": [
+      "early"
+    ],
+    "priority": 5,
+    "until": "2027-03-31",
+    "checked": "2026-12-31",
+    "review": "2027-01-21",
+    "region": "Global / international"
+  },
+  {
+    "name": "Ashoka Fellowship",
+    "route": "Check nomination availability",
+    "support": "Social entrepreneurship network",
+    "fit": "For founders who can show how their approach could change a wider system. Check the country of impact in the nomination form. Inactive regions may have nominations archived.",
+    "next": "Review selection criteria and use the self-nomination option if your region is active.",
+    "url": "https://www.ashoka.org/en-us/engage/recommend/fellow/form",
+    "stages": [
+      "early",
+      "growth"
+    ],
+    "priority": 3,
+    "checked": "2026-12-31",
+    "review": "2027-01-28",
+    "region": "Global / international"
+  },
+  {
+    "name": "Thiel Fellowship",
+    "route": "Year-round applications",
+    "support": "$250,000 over two years, equity-free",
+    "fit": "Applicants must be 22 or younger without a university degree. Show meaningful progress on a concrete idea. Students must leave school to accept the fellowship.",
+    "next": "Check the age and education rules before preparing a submission.",
+    "url": "https://thielfellowship.org/faq/",
+    "stages": [
+      "pilot",
+      "early",
+      "growth"
+    ],
+    "priority": 2,
+    "topics": [
+      "technology",
+      "ai",
+      "open-source",
+      "data",
+      "enterprise"
+    ],
+    "checked": "2026-12-31",
+    "review": "2027-01-27",
+    "region": "Global / international"
+  },
+  {
+    "name": "Resolution Fellowship",
+    "route": "Student competition",
+    "support": "Seed funding and mentorship for selected teams",
+    "fit": "Undergraduate founders with at least one teammate and a new social venture. Prior institutional funding disqualifies the project. An eligible founder must present in person at a partner conference.",
+    "next": "Find a Social Venture Challenge you can attend and check its dates.",
+    "url": "https://resolutionproject.org/become-a-resolution-fellow/",
+    "stages": [
+      "idea",
+      "pilot",
+      "early"
+    ],
+    "priority": 1,
+    "checked": "2026-12-31",
+    "review": "2027-01-14",
+    "region": "Global / international"
+  },
+  {
+    "name": "Mozilla Foundation Fellowship",
+    "route": "Watch next cycle",
+    "support": "2027 independent track offered a $100,000 stipend and $25,000 project budget",
+    "fit": "For individuals building technology in the public interest. The first round closed December 17, 2026. Only invited applicants can submit on March 12, 2027.",
+    "next": "Watch for the next public call.",
+    "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+    "stages": [
+      "idea",
+      "pilot",
+      "early",
+      "growth"
+    ],
+    "priority": -5,
+    "topics": [
+      "technology",
+      "open-source",
+      "ai",
+      "digital-rights",
+      "data",
+      "media"
+    ],
+    "checked": "2026-12-31",
+    "review": "2027-06-01",
+    "region": "Global / international"
+  },
+  {
+    "name": "Mercatus · Emergent Ventures",
+    "route": "Direct application",
+    "support": "Fellowship and grant funding for original, scalable ideas",
+    "fit": "Worldwide, age 13 and up. Explain what makes your idea unusual and how it could improve society at scale.",
+    "next": "Write your own submission. Mercatus permits AI only for proofreading.",
+    "url": "https://www.mercatus.org/emergent-ventures",
+    "stages": [
+      "idea",
+      "pilot",
+      "early",
+      "growth"
+    ],
+    "topics": [
+      "technology",
+      "open-source",
+      "research",
+      "data",
+      "ai"
+    ],
+    "priority": 4,
+    "checked": "2026-12-31",
+    "review": "2027-01-14",
+    "region": "Global / international"
+  },
+  {
+    "name": "Truist Foundation Fellowship · Watson Institute",
+    "route": "US only · Priority January 17, 2027",
+    "support": "Funded 16-week training and mentorship program",
+    "fit": "Age 18+. Must be based in and serving AL, FL, GA, NC, SC, TN, MD, NJ, PA, VA, DC, WV, TX, IN, KY or OH. Local economic mobility, small business or community work. Requires 1–5 years operating, fewer than 10 employees, measurable results and financial traction.",
+    "next": "Apply early. Later applications are reviewed while places remain. Confirm availability for mandatory workshops.",
+    "url": "https://watson.is/truist-foundation-fellowship/",
+    "stages": [
+      "early",
+      "growth"
+    ],
+    "topics": [
+      "enterprise",
+      "community",
+      "education"
+    ],
+    "priority": 1,
+    "checked": "2026-12-31",
+    "review": "2027-01-07",
+    "until": "2027-01-17",
+    "region": "US only"
+  },
+  {
+    "name": "Halcyon · Founder fellowships",
+    "route": "Year-round eligibility survey",
+    "support": "Screening for future accelerator cohorts",
+    "fit": "For-profit impact ventures with a working minimum viable product and a scalable model. Geography and sectors vary by cohort.",
+    "next": "Submit the survey once. Halcyon invites matches to a second round. A Palestine-specific cohort has not been confirmed.",
+    "url": "https://halcyonaccelerator.org/applicants/",
+    "stages": [
+      "pilot",
+      "early",
+      "growth"
+    ],
+    "topics": [
+      "enterprise",
+      "health",
+      "climate",
+      "agriculture",
+      "food"
+    ],
+    "priority": 2,
+    "checked": "2026-12-31",
+    "review": "2027-01-20",
+    "region": "Global / international"
+  },
+  {
+    "name": "Yunus & Youth Fellowship",
+    "route": "Check next intake",
+    "support": "Six months of online social business training",
+    "fit": "English-speaking social business founders or decision-makers, usually ages 18–30. Exceptions possible.",
+    "next": "Check the next cohort dates before preparing an application. No current deadline verified.",
+    "url": "https://yunusandyouth.com/fellowship-program/",
+    "stages": [
+      "pilot",
+      "early"
+    ],
+    "topics": [
+      "enterprise",
+      "community"
+    ],
+    "priority": 1,
+    "checked": "2026-12-31",
+    "review": "2027-01-15",
+    "region": "Global / international"
+  },
+  {
+    "name": "Cartier Women’s Initiative · Regional Awards",
+    "route": "Upcoming · April 15–June 15, 2027",
+    "support": "Fellowship plus regional awards. Previous first prize was $100,000.",
+    "fit": "Women founders of for-profit impact businesses, including in MENA. Prior criteria included ownership, team size and revenue thresholds.",
+    "next": "Review the new rules when the call opens. The listed eligibility details refer to the prior round.",
+    "url": "https://www.cartierwomensinitiative.com/regional-awards",
+    "stages": [
+      "early",
+      "growth"
+    ],
+    "topics": [
+      "enterprise",
+      "equity"
+    ],
+    "priority": 1,
+    "checked": "2026-12-31",
+    "review": "2027-04-08",
+    "until": "2027-04-14",
+    "region": "Global / international"
+  }
+]

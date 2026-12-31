@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Watermelon Grants • Collection</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f8f1;color:#113c34;font:16px/1.5 system-ui;margin:0}main{max-width:1190px;margin:auto;padding:4vw}header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;font-weight:650}header b:before{content:'';display:inline-block;background:#f46b62;border-bottom:6px solid #14755d;width:30px;height:13px;border-radius:0 0 40px 40px;margin-right:10px;transform:rotate(15deg)}h1{font:normal clamp(34px,6vw,68px)/1 Georgia;margin:45px 0 22px;letter-spacing:-.045em}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));background:#113c34;color:white;padding:22px;border-radius:14px;gap:18px}section b{display:block;font:32px Georgia;color:#cbf2c6}small,footer{font-size:13px}p,footer{color:#50665f}nav{margin-top:36px}button,input,select{font:inherit;border:1px solid #bbc9c0;background:white;padding:9px 16px;border-radius:22px;color:inherit;max-width:100%}button{cursor:pointer}button.on{background:#113c34;color:white}input{flex:1;min-width:190px}.row{justify-content:space-between}article{border-top:1px solid #ccdad0;padding:17px 0;overflow-wrap:anywhere}article p{margin:5px 0}a{color:#126954}footer{margin-top:34px}#hint{max-width:85ch}#list{margin:14px 0}#count{font-weight:600}details{margin-top:6px}summary{cursor:pointer}
+
+.tag{background:#e1eddf;font-size:12px;display:inline-block;padding:3px 9px;border-radius:5px;margin:2px 4px 2px 0}
+.tag.palestine{background:#ffd5cc;color:#802d20} .tag.review{background:#fff0c9}
+select{font-size:14px;max-width:230px}
+table{width:100%;text-align:right;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:14px}th,td{padding:7px;border-bottom:1px solid #ced9ce}th:first-child,td:first-child{text-align:left}summary{font-weight:650} #overview{background:white;padding:14px;border-radius:12px} #filters{margin:0 0 12px;justify-content:flex-start} #evidence{font-size:13px;color:#51685f}
+</style>
+<main><header><b>Watermelon Grants</b><small id="stamp"></small></header><h1>Grant research desk</h1><section id="stats"></section><p id="context"></p>
+<details id="overview"><summary>View all causes across the database</summary><p>Each row counts once per matched cause. Totals overlap. Direct references indicate a connection, including mentions that may involve restrictions.</p><div style="overflow:auto"><table><thead><tr><th>Cause</th><th>US awards</th><th>UK awards</th><th>Direct US Palestine rows</th><th>All notices</th><th>Current candidates</th></tr></thead><tbody id="coverage"></tbody></table></div></details>
+<nav id="tabs"></nav><p id="hint"></p><div id="filters" class="row"><select aria-label="Cause" id="cause"></select><span>+</span><select aria-label="Second cause" id="second"></select><select aria-label="Connection" id="status"><option value="">All connections</option><option value="direct">Direct mention / ID</option><option value="context">Context only</option><option value="adjacent">Adjacent cause</option><option value="place-review">Check place name</option><option value="restriction-review">Check restrictions</option><option value="other">Other</option></select></div><div class="row"><input id="q" type="search" aria-label="Search this collection" placeholder="Search this collection…"><span id="count"></span></div><div id="list"></div><button id="more">Show more ↓</button>
+<footer>Local research snapshot · <a href="https://www.irs.gov/charities-non-profits/form-990-series-downloads">IRS bulk filings</a> · <a href="https://www.grants.gov/xml-extract">Grants.gov XML</a> · <a href="https://www.kindora.co/en/llm-info">Kindora benchmark</a>. The full history is available in watermelon.sqlite.</footer></main>
+<script>
+const [s,...sets]=/*DATA*/;
+const $=id=>document.getElementById(id),fmt=n=>Number(n).toLocaleString('en-US'),esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+$('stamp').textContent='LOCAL SNAPSHOT   /   '+s.date;
+$('stats').innerHTML=[[s.awards,'US award rows'],[s.filers,'US paying organizations'],[s.uk||0,'UK publisher awards'],[s.opportunities,'Federal notices, all dates']].map(([n,l])=>'<div><b>'+fmt(n)+'</b>'+l+'</div>').join('');
+$('context').textContent=fmt(s.combined)+' historical rows across '+s.archives+' IRS archives and UK publishers. '+fmt(s.award_status.multi+(s.uk_status?.multi||0))+' match multiple tags. Recipient sector is used when the award text gives no specific cause.';
+$('coverage').innerHTML=s.causes.map(c=>'<tr><td>'+esc(c.cause)+'</td>'+[c.award_rows,c.uk_award_rows||0,c.direct_palestine_awards,c.notices,c.current_grant_candidates].map(x=>'<td>'+fmt(x)+'</td>').join('')+'</tr>').join('');
+const causeOptions=s.causes.map(c=>'<option value="'+c.tag+'">'+esc(c.cause)+'</option>').join('');
+$('cause').innerHTML='<option value="">All causes</option>'+causeOptions;
+$('second').innerHTML='<option value="">Add another cause</option>'+causeOptions;
+let tab=0,limit=30;
+const labels=['Palestine review','Federal grant notices','Website leads','Founder examples','Palestine notices','UK Palestine review'];
+const hints=['Historical payments with Palestine references across '+fmt(s.prospects)+' filers. Review each mention for relevance. Intermediaries, unrelated places and opposing projects may appear. Use Direct mention / ID to narrow the list.','US federal grants with a current date window at collection. Filter by Adjacent cause to explore possible project fits. Check eligibility, revisions and status at the source.','Candidate links from monitored sites. These include guidance and past rounds. Verify before listing.','Selected names in tech, advocacy and cultural work. Payments may pass through sponsors or donor-advised funds. No open application is implied.','Federal notices across all dates. Includes expired and restrictive mentions. Verify at the original source.','Organization awards from UK 360Giving publishers, across all dates and currencies. Matched terms and labels are our additions.'];
+function draw(){
+ $('hint').textContent=hints[tab];
+ const terms=$('q').value.toLowerCase().trim().split(/\s+/);
+ $('filters').style.display=tab===2?'none':'flex';
+ const rows=sets[tab].filter(r=>{
+ if(tab!==2){
+   const tags=r.tags.split('|');
+   if(['cause','second'].some(id=>$(id).value&&!tags.includes($(id).value)))return false;
+   if($('status').value&&$('status').value!==r.relevance)return false;
+ }
+ const t=Object.values(r).join(' ').toLowerCase();return terms.every(v=>t.includes(v))});
+ $('count').textContent=fmt(rows.length)+' results';
+ $('more').hidden=rows.length<=limit;
+ $('list').innerHTML=rows.slice(0,limit).map(r=>{
+ let [a,b,c,d]=(tab===0||tab===3)?[r.name,'$'+fmt(r.cash)+' cash'+(r.noncash?' + $'+fmt(r.noncash)+' noncash':''),r.recipient+' · '+(r.purpose||'No purpose provided'), 'Tax period ending '+r.period+' · '+r.form+' · EIN '+r.ein+' · '+r.member+' · line '+r.line+' · Noncash $'+fmt(r.noncash)]:(tab===1||tab===4)?[r.title,r.deadline?'Deadline '+r.deadline:'No listed deadline',r.agency,r.eligible]:tab===5?[r.funder,(r.currency||'')+' '+fmt(r.amount),r.recipient+' · '+r.title+' · '+r.description,r.award_date+' · '+r.publisher]:[r.label||new URL(r.origin).hostname,'',r.url,r.origin];
+ const badges=r.tags?r.tags.split('|').map(t=>'<span class="tag '+esc(t)+'">'+esc(t)+'</span>').join('')+'<span class="tag review">'+esc(r.relevance)+'</span>':'';
+ const attribution=tab===5?' · <a target="_blank" rel="noopener" href="'+esc(r.source)+'">Publisher file</a> · <a href="'+esc(r.licence)+'" target="_blank" rel="noopener">CC BY 4.0</a>':'';
+ return '<article>'+badges+(r.evidence?'<small> Matched '+esc(r.evidence)+'</small>':'')+'<div class="row"><strong>'+esc(a)+'</strong><b>'+esc(b)+'</b></div><p>'+esc(c)+'</p><small>'+esc(d)+' · <a target="_blank" rel="noopener noreferrer" href="'+esc(r.url)+'">'+((tab===1||tab===2||tab===4||tab===5)?'Visit source ↗':'IRS archive (large ZIP) ↓')+'</a>'+attribution+'</small></article>'
+ }).join('')||'No results. Try a different term.';
+}
+labels.forEach((label,i)=>{let el=document.createElement('button');el.textContent=label;el.onclick=()=>{tab=i;limit=30;for(const id of ['cause','second','status'])$(id).value='';$('q').value='';[...$('tabs').children].forEach(x=>x.classList.toggle('on',x===el));draw()};$('tabs').append(el)});
+for(const id of ['cause','second','status'])$(id).onchange=()=>{limit=30;draw()};
+$('q').oninput=()=>{limit=30;draw()};$('more').onclick=()=>{limit+=30;draw()};$('tabs').firstChild.click();
+</script></html>

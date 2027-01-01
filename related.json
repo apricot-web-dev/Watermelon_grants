@@ -91,5 +91,40 @@
     "checked": "2026-12-31",
     "review": "2027-01-21",
     "region": "Global / international"
+  },
+  {
+    "name": "Al Madad Foundation · Small Grants 2027",
+    "support": "Five £15,000 grants plus organizational training",
+    "fit": "Small charities registered and working in Lebanon, Jordan or Egypt. Focus on displaced women’s livelihoods and ability to support their families.",
+    "topics": [
+      "employment",
+      "enterprise",
+      "equity",
+      "displacement"
+    ],
+    "url": "https://www.almadadfoundation.org/small-grants-call-2027",
+    "kind": "Upcoming grant",
+    "region": "MENA",
+    "next": "Concept notes open January 19 and close February 22, 2027. Confirm the application form before submission.",
+    "checked": "2027-01-01",
+    "review": "2027-01-19",
+    "deadline": "2027-02-22"
+  },
+  {
+    "name": "Al Madad Foundation · Spring Grant 2027",
+    "support": "Up to £100,000 for up to three years. The total round budget is £100,000.",
+    "fit": "Registered charities improving access to formal schooling for displaced and vulnerable children in the Middle East. In-person projects for ages 5–18 preferred. Requires safeguarding and sole funding for the proposed project or new element. Confirm eligible location.",
+    "topics": [
+      "education",
+      "children",
+      "displacement"
+    ],
+    "url": "https://www.almadadfoundation.org/spring-grant-call-2027",
+    "kind": "Upcoming grant",
+    "region": "MENA",
+    "next": "Concept notes open January 19 and close February 22, 2027. Confirm the application form before submission.",
+    "checked": "2027-01-01",
+    "review": "2027-01-19",
+    "deadline": "2027-02-22"
   }
 ]

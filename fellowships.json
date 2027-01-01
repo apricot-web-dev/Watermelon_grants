@@ -225,5 +225,28 @@
     "review": "2027-04-08",
     "until": "2027-04-14",
     "region": "Global / international"
+  },
+  {
+    "name": "Gratitude Network Fellowship",
+    "region": "Global / international",
+    "route": "Apply by January 15, 2027",
+    "support": "13 months of leadership coaching. Tiered tuition of $0–$4,000 with scholarships available. No cash award confirmed.",
+    "fit": "Full-time strategic leaders with advanced English at registered nonprofits serving children or youth in education, health or rights. At least two years operating, two full-time equivalent staff and a $50,000–$2 million budget required.",
+    "next": "Confirm the time commitment and tuition tier before applying.",
+    "stages": [
+      "early",
+      "growth"
+    ],
+    "topics": [
+      "children",
+      "education",
+      "health",
+      "rights"
+    ],
+    "priority": 3,
+    "checked": "2027-01-01",
+    "review": "2027-01-12",
+    "until": "2027-01-15",
+    "url": "https://gratitude-network.org/get-involved/fellowship-application/"
   }
 ]

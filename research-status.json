@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "total": 1301,
-  "source_checks": 53,
+  "source_checks": 75,
   "missing": 810,
-  "recovered": 37,
+  "recovered": 38,
   "searched": 810,
-  "candidates": 65,
-  "remaining": 1245,
+  "candidates": 64,
+  "remaining": 1220,
   "due": 0,
   "batch": 25,
   "actions": {
     "Open": 2,
-    "Inquire": 5,
-    "Monitor": 11,
-    "Research": 25,
-    "Channel": 3,
-    "Skip": 7,
-    "Unresolved": 3,
-    "Unreviewed": 1245
+    "Inquire": 6,
+    "Monitor": 16,
+    "Research": 28,
+    "Channel": 10,
+    "Skip": 13,
+    "Unresolved": 6,
+    "Unreviewed": 1220
   }
 }

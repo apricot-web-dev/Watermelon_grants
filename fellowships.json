@@ -248,5 +248,46 @@
     "review": "2027-01-12",
     "until": "2027-01-15",
     "url": "https://gratitude-network.org/get-involved/fellowship-application/"
+  },
+  {
+    "name": "Climatebase Fellowship",
+    "region": "Global / international",
+    "route": "Cohort 11 applications · Priority January 12",
+    "support": "12 weeks of climate training, capstone work and startup demo opportunities. No cash grant verified.",
+    "fit": "Early climate founders and people building project teams. Confirm location, language, tuition and attendance requirements before committing.",
+    "next": "Use the application link for priority consideration. The information session RSVP is separate.",
+    "url": "https://climatebase.org/fellowship",
+    "stages": [
+      "idea",
+      "pilot",
+      "early"
+    ],
+    "topics": [
+      "climate"
+    ],
+    "priority": 2,
+    "checked": "2027-01-02",
+    "review": "2027-01-07",
+    "until": "2027-01-12"
+  },
+  {
+    "name": "Breakthrough Energy Fellows · Innovator",
+    "region": "Global / international",
+    "route": "Watch next cycle · Cohort 7 closed",
+    "support": "One year of full-time climate technology commercialization support. Confirm funding terms for the next cohort.",
+    "fit": "Early technologies with major emissions reduction potential or meaningful climate adaptation. Typically under $2M in dilutive investment and incorporated before starting. Check country rules when the next call opens.",
+    "next": "Wait for a new concept paper round before submitting a proposal and pitch deck.",
+    "url": "https://apply.breakthroughenergy.org/prog/cohort_7_application/",
+    "stages": [
+      "pilot",
+      "early"
+    ],
+    "topics": [
+      "climate",
+      "technology"
+    ],
+    "priority": -2,
+    "checked": "2027-01-02",
+    "review": "2027-04-01"
   }
 ]

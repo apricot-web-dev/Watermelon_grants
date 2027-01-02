@@ -126,5 +126,20 @@
     "checked": "2027-01-01",
     "review": "2027-01-19",
     "deadline": "2027-02-22"
+  },
+  {
+    "name": "Wellcome Discovery Awards",
+    "kind": "Grant",
+    "region": "Global / international",
+    "support": "Research costs for up to eight years, averaging £3.5 million per award.",
+    "fit": "Established researchers must lead health discovery research through eligible UK or selected African, South Asian or Southeast Asian institutions. Palestine-based experts could join as coapplicants with an eligible lead. Not general service delivery funding.",
+    "next": "Check the host country list and research remit with a lead investigator. Applications accepted year-round.",
+    "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+    "topics": [
+      "research",
+      "health"
+    ],
+    "checked": "2027-01-02",
+    "review": "2027-02-02"
   }
 ]
